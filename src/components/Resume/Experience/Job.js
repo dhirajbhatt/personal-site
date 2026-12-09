@@ -5,7 +5,7 @@ import Markdown from 'markdown-to-jsx';
 
 const Job = ({
   data: {
-    name, position, url, startDate, endDate, summary, highlights,
+    name, position, url, startDate, endDate, current, summary, highlights,
   },
 }) => (
   <article className="jobs-container">
@@ -14,14 +14,16 @@ const Job = ({
         <a href={url}>{name}</a> - {position}
       </h4>
       <p className="daterange">
-        {' '}
-        {dayjs(startDate).format('MMMM YYYY')} -{' '}
-        {endDate ? dayjs(endDate).format('MMMM YYYY') : 'PRESENT'}
+        {startDate ? dayjs(startDate).format('MMMM YYYY') : null}
+        {startDate && (endDate || current) ? ' - ' : null}
+        {endDate ? dayjs(endDate).format('MMMM YYYY') : null}
+        {!endDate && current ? 'PRESENT' : null}
       </p>
     </header>
     {summary ? (
       <Markdown
         options={{
+          forceBlock: true,
           overrides: {
             p: {
               props: {
@@ -34,7 +36,7 @@ const Job = ({
         {summary}
       </Markdown>
     ) : null}
-    {highlights ? (
+    {highlights && highlights.length ? (
       <ul className="points">
         {highlights.map((highlight) => (
           <li key={highlight}>{highlight}</li>
@@ -49,8 +51,9 @@ Job.propTypes = {
     name: PropTypes.string.isRequired,
     position: PropTypes.string.isRequired,
     url: PropTypes.string.isRequired,
-    startDate: PropTypes.string.isRequired,
+    startDate: PropTypes.string,
     endDate: PropTypes.string,
+    current: PropTypes.bool,
     summary: PropTypes.string,
     highlights: PropTypes.arrayOf(PropTypes.string.isRequired),
   }).isRequired,

@@ -23,6 +23,7 @@ Experience.propTypes = {
       url: PropTypes.string,
       startDate: PropTypes.string,
       endDate: PropTypes.string,
+      current: PropTypes.bool,
       highlights: PropTypes.arrayOf(PropTypes.string),
       summary: PropTypes.string,
     }),

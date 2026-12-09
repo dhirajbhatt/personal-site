@@ -139,3 +139,13 @@
     display: block;
   }
 }
+
+#resume .patents {
+  padding-top: 1.6em;
+  .title {
+    text-align: center;
+  }
+  .points li {
+    font-size: 0.9em;
+  }
+}

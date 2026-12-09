@@ -5,27 +5,43 @@
  * @property {string} name
  * @property {string} position
  * @property {string} url
- * @property {string} startDate
+ * @property {string|undefined} startDate
+ * @property {boolean|undefined} current
  * @property {string|undefined} endDate
  * @property {string|undefined} summary
  * @property {string[]} highlights
  */
 const work = [
   {
+    name: 'Alakhy',
+    position: 'Founder',
+    url: 'https://alakhy.com',
+    current: true,
+    summary:
+      'My boutique technology firm covering strategy, architecture, and product development. Founders, CEOs, and boards bring me in for first-principles product and platform direction, agentic AI adoption, setting up India Technology Centres, technical due diligence, and fractional CTO leadership.',
+    highlights: [
+      'Agentic AI engineering. Helping teams move from AI-assisted coding to agent-supported workflows across specification, code, testing, and release validation, improving speed while keeping quality and human review intact.',
+      'Product & platform direction. Working with founders and leaders from first principles to shape roadmaps, shared platforms, and practical unit economics.',
+      'Investor & M&A due diligence. Reviewing acquisition targets and technology stacks for architectural soundness, IP value, security posture, and integration risk.',
+      'Setting up Technology Centres. Helping global teams establish India engineering centres from the ground up, focusing on local leadership, site economics, and real product ownership.',
+    ],
+  },
+  {
     name: 'KOKO Networks',
     position: 'Chief Architect, Head of Software Engineering, India Head',
     url: 'https://kokonetworks.com',
     startDate: '2021-07-01',
+    current: true,
     summary:
-      'I led the architecture and execution of a production platform where software met real operations. The work combined SaaS, IoT, and data systems that supported field hardware, customer journeys, payments, logistics, and internal operations. I built and led distributed teams across geographies and built a delivery cadence that held quality and reliability as first class outcomes.\n\nI spent a lot of time on platform foundations: resilient services, clean interfaces, disciplined delivery, and systems that teams could trust day after day. Data was treated as a product, with governance and privacy at the center, so business teams could make decisions with clarity. I also drove initiatives to improve cost discipline and operational efficiency without trading away reliability.',
+      'KOKO built one of Africa\'s largest digitally managed distributed energy networks: over 1.3 million consumers and more than 100 million litres of clean fuel through IoT-enabled distribution points. I led platform technology: the SaaS, IoT, and data systems behind field hardware, customer journeys, payments, logistics, and internal operations.\n\nEngineering, technology operations, and the India site reported to me, and I worked closely with the CEO, leadership team, and investors across product direction, fundraising discussions, commercial partnerships, and multi-country expansion.',
     highlights: [
-      'Built and scaled a multi pod engineering organisation across platform, data, mobile, and quality, with clear ownership, delivery accountability, and budget discipline',
-      'Defined and executed a multi country platform strategy aligning SaaS, IoT, and data foundations for current operations and future expansion',
-      'Modernised the hardware and IoT platform with a next generation device architecture designed for scale, reliability, repairability, and better unit economics',
-      'Built a PII compliant data ecosystem and analytics layer that enabled self serve insights and practical AI assisted decision support for operations and leadership',
-      'Strengthened release quality through automation, quality gates, and go no go discipline, improving confidence in production changes',
-      'Delivered cloud efficiency outcomes through infrastructure optimisation, contributing to meaningful year on year cost reduction while maintaining reliability',
-      'Tech footprint included AWS, Python, Flask, Kubernetes, Docker, Postgres, Celery, Vue.js, Kotlin, Firebase, AWS Glue, Redshift, SQL, and IoT telemetry and monitoring workflows',
+      'Agentic AI delivery. Moved engineering from AI-assisted coding to agent-supported delivery across feature design, code, test generation, and automated release validation, shortening the path from design to production while keeping quality high.',
+      'India site leadership. Built and ran the India centre as a self-sustaining unit, owning site budget, cost-to-serve, hiring, retention, leadership growth, and delivery to global leadership.',
+      'Platform & device architecture. Set the multi-country platform roadmap across SaaS, IoT, payments, and logistics, and led next-generation connected device architecture designed from first principles for reliability, repairability, and better unit economics.',
+      'Investors & commercial partnerships. Represented technology, product roadmaps, and unit economics during investor raises and commercial partner discussions.',
+      'Engineering organisation. Built a multi-pod team across platform, data, mobile, IoT, and quality, with clear system ownership, architecture governance, and disciplined release gates.',
+      'Data & decisions. Built a PII-compliant data platform giving operations and leadership self-serve visibility and AI-assisted decision support.',
+      'Technology operations & cloud cost. Owned internal systems, access governance, and vendor relationships to production standards, while delivering year-on-year cloud cost reductions with no loss of reliability.',
     ],
   },
   {
@@ -35,12 +51,11 @@ const work = [
     startDate: '2018-06-01',
     endDate: '2021-07-01',
     summary:
-      'I served as a principal architect and people manager across teams in India and globally. The work blended product roadmap, architecture governance, and execution across enterprise scale BI and platform components. I focused on building consistency across product suites so engineering teams could move faster with fewer surprises.\n\nA major theme was building a common platform foundation: standardising runtimes, language versions, build systems, and dependency governance to address licensing changes, security posture, and long term maintainability.',
+      'Served as Chief Architect and engineering leader within the India Center of Excellence, bringing together product roadmap, platform consistency, and engineering execution across enterprise-scale BI (QMF) and core platform components.',
     highlights: [
-      'Owned architecture and roadmap direction for the QMF BI product line, supporting an established enterprise business line',
-      'Defined and governed a common platform foundation across product suites, standardising runtimes, language versions, build systems, and open source dependencies to improve security, compliance, and maintainability',
-      'Worked across distributed teams and functions to align product strategy, engineering execution, and customer expectations',
-      'Raised technical consistency and delivery reliability by simplifying shared foundations and reducing upgrade and integration risk',
+      'Common platform foundation. Defined and governed a shared platform foundation across product suites, standardising runtimes, language versions, build systems, and open-source dependencies to improve security, licensing compliance, and maintainability.',
+      'Product roadmap & alignment. Owned architecture and roadmap direction for the QMF BI product line, working across distributed engineering, product management, and enterprise customers.',
+      'CoE ownership & IP. Strengthened the India centre\'s technical ownership, encouraging reusable platform components, patentable engineering work, and steady, predictable delivery.',
     ],
   },
   {
@@ -50,12 +65,11 @@ const work = [
     startDate: '2015-05-01',
     endDate: '2018-05-01',
     summary:
-      'I established and scaled an India development centre and led engineering execution across core product areas. The work involved enterprise customers, security and compliance expectations, and high bar delivery. I operated across hiring, org setup, engineering leadership, and customer facing technical work.\n\nThe theme was building teams and systems that delivered reliably under real constraints, while meeting demanding certification and validation needs.',
+      'Established and scaled SevOne\'s India development centre from scratch, leading hiring, team formation, core product engineering, security certifications, and customer-facing technical work.',
     highlights: [
-      'Established the India development centre from scratch, covering hiring, team formation, and engineering execution',
-      'Helped drive security and compliance outcomes including Common Criteria certifications and FIPS validation efforts',
-      'Served as engineering representative in customer POVs with global enterprise partners and operators',
-      'Owned architecture and engineering strategy goals and delivered meaningful cost savings through platform and execution improvements',
+      '0-to-1 centre build. Set up the India engineering centre from the ground up, covering hiring, local leadership, operational setup, and delivery across core network-monitoring products.',
+      'Security & compliance certifications. Helped guide engineering execution through demanding security validations, including Common Criteria certifications and FIPS compliance.',
+      'Customer engagements & efficiency. Represented engineering in customer proof-of-values (POVs) with global telecom operators and enterprise partners, while delivering meaningful cost savings through platform and execution improvements.',
     ],
   },
   {
@@ -65,19 +79,12 @@ const work = [
     startDate: '2008-01-01',
     endDate: '2011-01-01',
     summary:
-      'I worked as a Principal Engineer on enterprise security and mobility platforms, with a strong focus on device management, application security, and platform evolution. I led development of key components of Norton’s MDM solution across Android and OSX, and contributed deeply to security architecture, performance, and reliability. This role strengthened my hands on engineering depth while also expanding my responsibilities across architecture, mentoring, and cross team leadership.',
+      'Worked as a Principal Engineer on enterprise security and mobility platforms, focusing on device management, application security, and platform architecture. Led development of core components for Norton\'s MDM solution across Android and macOS while mentoring teams and supporting enterprise customers.',
     highlights: [
-      'Led development of core MDM features for Android and OSX as part of Norton device management solutions',
-      'Designed and built application security libraries to detect jailbreak, root access, and unsafe device states prior to app installation',
-      'Contributed to the architecture initiative that transitioned the platform toward a microservices based design',
-      'Finalist at Symantec Cyber War Games 2015 held in Mountain View',
-      'Worked with autonomous vendors to clear FIPS 140 2 and Common Criteria certification requirements',
-      'Trained and mentored multiple product teams on security fundamentals, encryption, digital signing, and certificates',
-      'Recipient of the Symantec Standing Ovation Award for contributions to the CCS External Data Integrator product',
-      'Built and scaled lab infrastructure including capacity planning, procurement, deployment, and operational readiness',
-      'Hired, mentored, and coached engineers within scrum teams, driving strong delivery and quality outcomes',
-      'Defined performance metrics and proof of concept tools, and helped drive test driven development and high automation coverage',
-      'Supported RFPs, proof of concepts, client demos, and engineering escalations in collaboration with support teams',
+      'Mobile & device security. Led development of core MDM features for Android and macOS, and built application security libraries to detect jailbreak, root access, and unsafe device states before app execution.',
+      'Architecture & certifications. Contributed to transitioning the platform toward a microservices design and worked with external labs to clear FIPS 140-2 and Common Criteria certifications.',
+      'Customer work & recognition. Supported enterprise RFPs, POCs, client demos, and escalations; received the Symantec Standing Ovation Award (CCS External Data Integrator) and was a Finalist at the Symantec Cyber War Games in Mountain View.',
+      'Engineering foundations. Built and scaled lab infrastructure, mentored teams on encryption, digital signing, and PKI, and helped drive test-driven development and high automation coverage.',
     ],
   },
   {
@@ -87,13 +94,10 @@ const work = [
     startDate: '2006-01-01',
     endDate: '2008-01-01',
     summary:
-      'I worked in R&D on enterprise security products, with ownership of core components and close collaboration across product, engineering, and customer teams. This role provided early exposure to how security products are built, operated, and supported at scale, and shaped my foundation in reliability, system design, and customer driven engineering.',
+      'Worked in R&D on enterprise security products, owning core components and working closely across product, engineering, and customer teams.',
     highlights: [
-      'Sole owner of SiteProtector within an independent onsite team, responsible for delivery and stability',
-      'Contributed to product and technical documentation for BBP, Business Continuity Plans, and OPAL process libraries',
-      'Conducted training on Virtual Private Networks as part of Train the Trainers initiatives with CSI, IBM Software Labs, and academic institutions',
-      'Awarded Bravo The Best of IBM on multiple occasions for delivery quality, training contributions, and successful proof of concept implementations',
-      'Aligned with the Product Management track to provide early feedback and insights on upcoming product releases',
+      'Component ownership. Served as sole technical owner of SiteProtector within an independent onsite team, responsible for stability and delivery; awarded Bravo: The Best of IBM multiple times for delivery quality, training, and customer POCs.',
+      'Documentation & training. Contributed to Business Continuity Plans (BBP) and OPAL process libraries, worked with Product Management on upcoming releases, and led VPN training with CSI, IBM Software Labs, and academic institutions.',
     ],
   },
 ];

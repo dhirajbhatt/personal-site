@@ -1,73 +1,57 @@
 const skills = [
-  // Management first
-  { title: 'Technology strategy and platform roadmap', competency: 5, category: ['Management'] },
-  { title: 'Engineering organisation design', competency: 5, category: ['Management'] },
-  { title: 'Distributed team leadership', competency: 5, category: ['Management'] },
-  { title: 'Hiring and capability building', competency: 5, category: ['Management'] },
-  { title: 'Delivery governance', competency: 5, category: ['Management'] },
-  { title: 'Budget ownership and cost discipline', competency: 4, category: ['Management'] },
-  { title: 'Stakeholder management', competency: 4, category: ['Management'] },
-  { title: 'Operational risk management', competency: 4, category: ['Management'] },
+  // Agentic AI & AI-Native Engineering
+  { title: 'Agent-driven software delivery (agentic SDLC)', competency: 5, category: ['Agentic AI & AI-Native Engineering'] },
+  { title: 'AI-assisted feature design and specification', competency: 5, category: ['Agentic AI & AI-Native Engineering'] },
+  { title: 'Agent-generated tests and automated release validation', competency: 5, category: ['Agentic AI & AI-Native Engineering'] },
+  { title: 'Design-to-production cycle time reduction', competency: 5, category: ['Agentic AI & AI-Native Engineering'] },
+  { title: 'AI adoption and engineering governance', competency: 5, category: ['Agentic AI & AI-Native Engineering'] },
+  { title: 'Applied AI decision support', competency: 4, category: ['Agentic AI & AI-Native Engineering'] },
 
-  // Technology next, clean buckets
-  { title: 'Platform architecture', competency: 5, category: ['Engineering'] },
-  { title: 'Microservices architecture', competency: 5, category: ['Engineering'] },
-  { title: 'API design and integration', competency: 5, category: ['Engineering'] },
-  { title: 'Event driven systems', competency: 4, category: ['Engineering'] },
-  { title: 'Systems reliability and resilience', competency: 5, category: ['Engineering'] },
-  { title: 'Observability and incident response', competency: 4, category: ['Engineering'] },
-  { title: 'Python', competency: 5, category: ['Engineering'] },
-  { title: 'Flask', competency: 4, category: ['Engineering'] },
-  { title: 'PostgreSQL', competency: 5, category: ['Engineering'] },
-  { title: 'Celery', competency: 4, category: ['Engineering'] },
-  { title: 'AWS', competency: 5, category: ['Engineering'] },
-  { title: 'Kubernetes', competency: 4, category: ['Engineering'] },
-  { title: 'Docker', competency: 5, category: ['Engineering'] },
-  { title: 'Vue.js', competency: 4, category: ['Engineering'] },
-  { title: 'CI and CD pipelines', competency: 4, category: ['Engineering'] },
-  { title: 'Quality engineering and test automation', competency: 5, category: ['Engineering'] },
-  { title: 'Test driven development', competency: 4, category: ['Engineering'] },
-  { title: 'API automation', competency: 4, category: ['Engineering'] },
-  { title: 'Robot Framework', competency: 4, category: ['Engineering'] },
-  { title: 'Selenium', competency: 4, category: ['Engineering'] },
-  { title: 'Appium', competency: 3, category: ['Engineering'] },
+  // Strategy, Investors & Commercial BD
+  { title: 'First-principles product and platform roadmap', competency: 5, category: ['Strategy, Investors & Commercial BD'] },
+  { title: 'Investor raises and board communication', competency: 5, category: ['Strategy, Investors & Commercial BD'] },
+  { title: 'Technical due diligence and M&A evaluation', competency: 5, category: ['Strategy, Investors & Commercial BD'] },
+  { title: 'Commercial BD, enterprise RFPs and customer POVs', competency: 5, category: ['Strategy, Investors & Commercial BD'] },
+  { title: 'Intellectual property and patent strategy', competency: 5, category: ['Strategy, Investors & Commercial BD'] },
+  { title: 'Cloud cost optimisation and unit economics', competency: 5, category: ['Strategy, Investors & Commercial BD'] },
 
-  // Data and AI together
-  { title: 'Data strategy', competency: 5, category: ['Data and AI'] },
-  { title: 'Data governance and privacy', competency: 4, category: ['Data and AI'] },
-  { title: 'SQL', competency: 5, category: ['Data and AI'] },
-  { title: 'Data modelling', competency: 5, category: ['Data and AI'] },
-  { title: 'AWS Glue', competency: 4, category: ['Data and AI'] },
-  { title: 'Amazon Redshift', competency: 4, category: ['Data and AI'] },
-  { title: 'Analytics enablement', competency: 5, category: ['Data and AI'] },
-  { title: 'ML foundations', competency: 3, category: ['Data and AI'] },
-  { title: 'Applied AI decision support', competency: 3, category: ['Data and AI'] },
+  // Technology Excellence Centres & Site Leadership
+  { title: 'Ground-up Technology Excellence Centre (CoE / GCC) setup', competency: 5, category: ['Technology Excellence Centres & Site Leadership'] },
+  { title: 'Budget ownership and cost-to-serve', competency: 5, category: ['Technology Excellence Centres & Site Leadership'] },
+  { title: 'Hiring, retention and talent strategy', competency: 5, category: ['Technology Excellence Centres & Site Leadership'] },
+  { title: 'Leadership development and succession', competency: 4, category: ['Technology Excellence Centres & Site Leadership'] },
+  { title: 'Distributed team governance and delivery to global leadership', competency: 5, category: ['Technology Excellence Centres & Site Leadership'] },
 
-  // IoT and operations
-  { title: 'IoT telemetry and monitoring', competency: 4, category: ['IoT and Operations'] },
-  { title: 'Fleet operations tooling', competency: 4, category: ['IoT and Operations'] },
-  { title: 'Device fleet reliability', competency: 4, category: ['IoT and Operations'] },
+  // Platform, Cloud & Data
+  { title: 'Platform and microservices architecture', competency: 5, category: ['Platform, Cloud & Data'] },
+  { title: 'Event-driven systems and APIs', competency: 5, category: ['Platform, Cloud & Data'] },
+  { title: 'Systems reliability, observability and incident response', competency: 5, category: ['Platform, Cloud & Data'] },
+  { title: 'IoT platforms and device fleets', competency: 4, category: ['Platform, Cloud & Data'] },
+  { title: 'AWS, Kubernetes, Docker, Python and PostgreSQL', competency: 5, category: ['Platform, Cloud & Data'] },
+  { title: 'PII-compliant data platforms and governance', competency: 5, category: ['Platform, Cloud & Data'] },
+  { title: 'Analytics enablement (Glue, Redshift, SQL)', competency: 4, category: ['Platform, Cloud & Data'] },
 
-  // Mobile unified
-  { title: 'Android engineering', competency: 3, category: ['Mobile'] },
-  { title: 'Kotlin', competency: 3, category: ['Mobile'] },
-  { title: 'Java', competency: 3, category: ['Mobile'] },
-  { title: 'Firebase', competency: 3, category: ['Mobile'] },
+  // Cyber Security & Compliance
+  { title: 'Cyber security strategy and risk governance', competency: 5, category: ['Cyber Security & Compliance'] },
+  { title: 'Security architecture, threat modelling and ethical hacking', competency: 5, category: ['Cyber Security & Compliance'] },
+  { title: 'Common Criteria and FIPS 140-2 certification', competency: 5, category: ['Cyber Security & Compliance'] },
+  { title: 'Application and device security (MDM, jailbreak and root detection)', competency: 5, category: ['Cyber Security & Compliance'] },
+  { title: 'Cryptography, digital signing and PKI', competency: 4, category: ['Cyber Security & Compliance'] },
 
-  // Security as one coherent bucket
-  { title: 'Security by design', competency: 4, category: ['Security'] },
-  { title: 'Application security fundamentals', competency: 4, category: ['Security'] },
-  { title: 'Threat modelling and secure review', competency: 3, category: ['Security'] },
-  { title: 'Compliance mindset and audit readiness', competency: 3, category: ['Security'] },
+  // Technology Operations
+  { title: 'Technology operations as a service to the business', competency: 5, category: ['Technology Operations'] },
+  { title: 'Identity and access management', competency: 4, category: ['Technology Operations'] },
+  { title: 'Tooling and vendor management', competency: 4, category: ['Technology Operations'] },
+  { title: 'Operational risk management', competency: 4, category: ['Technology Operations'] },
 ];
 
 const categories = [
-  { name: 'Management', color: '#2f4f4f' },
-  { name: 'Engineering', color: '#3b6ea5' },
-  { name: 'Data and AI', color: '#4b6b44' },
-  { name: 'IoT and Operations', color: '#2f5f6f' },
-  { name: 'Mobile', color: '#6b4f5f' },
-  { name: 'Security', color: '#5f3f3f' },
+  { name: 'Agentic AI & AI-Native Engineering', color: '#4b6b44' },
+  { name: 'Strategy, Investors & Commercial BD', color: '#2f4f4f' },
+  { name: 'Technology Excellence Centres & Site Leadership', color: '#7a5c2e' },
+  { name: 'Platform, Cloud & Data', color: '#3b6ea5' },
+  { name: 'Cyber Security & Compliance', color: '#5f3f3f' },
+  { name: 'Technology Operations', color: '#2f5f6f' },
 ];
 
 export { skills, categories };

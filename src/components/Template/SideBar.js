@@ -21,15 +21,17 @@ const SideBar = () => (
 
     <section className="blurb">
       <h2>About</h2>
-      <p>This is my personal space.</p>
       <p>
-        I enjoy building things, learning every day, and thinking deeply about
-        how people and systems behave. I care about clarity, simplicity, and
-        doing work that feels honest.
+        Technology Leader. Founder of{' '}
+        <a href="https://alakhy.com">Alakhy</a>.
       </p>
       <p>
-        Outside work, I love movies, cricket, snooker, and long conversations
-        that wander from philosophy to everyday life.
+        Building thoughtful platforms, AI-native engineering teams, and
+        Technology Excellence Centres.
+      </p>
+      <p>
+        Outside work, I love movies, cricket, snooker, soap-making, and long
+        conversations that wander from philosophy to everyday life.
       </p>
       <ul className="actions">
         <li>
